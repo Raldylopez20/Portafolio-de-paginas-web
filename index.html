@@ -862,6 +862,15 @@
         card.addEventListener('touchcancel', resetTilt, { passive: true });
     });
 
+    // Evitar menú de guardar/arrastrar imagen al mantener presionado en móvil
+    document.querySelectorAll('.project-card, .hero-card-float').forEach(card => {
+        card.addEventListener('contextmenu', (e) => e.preventDefault());
+        card.addEventListener('dragstart', (e) => e.preventDefault());
+        card.querySelectorAll('img').forEach(img => {
+            img.setAttribute('draggable', 'false');
+        });
+    });
+
     // ============================================================
     // BOTONES MAGNÉTICOS en el hero
     // ============================================================

@@ -573,6 +573,19 @@ body::after {
     counter-increment: project-counter;
     transform-style: preserve-3d;
     will-change: transform;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.project-card img,
+.hero-card-float img {
+    pointer-events: none;
+    -webkit-user-drag: none;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
 }
 
 /* Glare overlay de Vanilla Tilt */
